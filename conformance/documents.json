@@ -53,7 +53,7 @@
       "sha256": "14d146c13d4d98a04b2c2c05498753bc60197696cea1b73860bfa23416cd15ce",
       "bytes": 54534,
       "pages": 1,
-      "provenance": "A wiki page in its print view. An edit to the page changes its digest, which the weekly check reports, and that is the point: a changed page is a reason to read it again."
+      "provenance": "A wiki page in its print view. Every load carries its own session id and token, so the digest names the copy that was read and no later copy matches it. The site refuses GitHub's runners, so the weekly check leaves this page out. An edit shows in the page's own last modified line: a date other than the one above is a reason to read it again."
     }
   ]
 }
