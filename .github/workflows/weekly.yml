@@ -80,8 +80,10 @@ jobs:
       - name: Install the text extractor
         run: sudo apt-get install --yes --no-install-recommends poppler-utils
 
-      - name: Bring the manual down and refuse any other file
-        run: python -m conformance.documents
+      - name: Bring down every document a runner can fetch and refuse any other file
+        run: |
+          python -m conformance.documents --only manufacturer/
+          python -m conformance.documents --only msvdp-20021112.txt
 
       - name: Every quote against the manual it names
         run: python -m conformance.quotes
